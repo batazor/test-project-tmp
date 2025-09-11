@@ -27,14 +27,9 @@ public class LoginSteps {
         context.loginPage.openPage();
     }
 
-    @When("Enters correct data")
-    public void enterValidCredentials() {
+    @When("Enters correct data and logs in")
+    public void enterValidCredentialsAndLogin() {
         context.loginPage.loginUser(context.userRegisterData);
-    }
-
-    @When("Logs in")
-    public void login() {
-        context.loginPage.clickLoginButton();
     }
 
     @Then("User is authorized")

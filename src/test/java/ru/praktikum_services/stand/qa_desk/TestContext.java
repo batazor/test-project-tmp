@@ -1,11 +1,5 @@
 package ru.praktikum_services.stand.qa_desk;
 
-import com.codeborne.selenide.WebDriverRunner;
-import io.cucumber.java.After;
-import io.cucumber.java.Before;
-import io.github.bonigarcia.wdm.WebDriverManager;
-import org.openqa.selenium.WebDriver;
-import org.openqa.selenium.chrome.ChromeDriver;
 import ru.praktikum_services.stand.qa_desk.api.AdCreateData;
 import ru.praktikum_services.stand.qa_desk.api.UserApi;
 import ru.praktikum_services.stand.qa_desk.api.UserRegisterData;
@@ -24,7 +18,5 @@ public class TestContext {
     public EditAdPage editAdPage = new EditAdPage();
     public CreateAdPage createAdPage = new CreateAdPage();
     public UserApi userApi = new UserApi();
-
-
 
 }

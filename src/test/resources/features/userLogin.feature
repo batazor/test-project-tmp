@@ -7,6 +7,5 @@ Feature: User login
   Scenario: successful authorization
     Given User is registered in the system
     When User opens login page
-    And Enters correct data
-    And Logs in
+    And Enters correct data and logs in
     Then User is authorized

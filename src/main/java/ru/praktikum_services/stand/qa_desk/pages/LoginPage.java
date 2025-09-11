@@ -1,6 +1,5 @@
 package ru.praktikum_services.stand.qa_desk.pages;
 
-import com.codeborne.selenide.Selenide;
 import ru.praktikum_services.stand.qa_desk.api.UserRegisterData;
 import com.codeborne.selenide.SelenideElement;
 
@@ -13,8 +12,8 @@ public class LoginPage extends BasePage {
 
     private final SelenideElement emailInput = $(EMAIL_INPUT_SELECTOR);
     private final SelenideElement passwordInput = $(PASSWORD_INPUT_SELECTOR);
-    private final SelenideElement loginButton = $(LOGIN_BUTTON_XPATH);
-    private final SelenideElement registerButton = $(REGISTER_BUTTON_XPATH);
+    private final SelenideElement loginButton = $x(LOGIN_BUTTON_XPATH);
+    private final SelenideElement registerButton = $x(REGISTER_BUTTON_XPATH);
 
     @Override
     public void openPage() {
@@ -22,17 +21,14 @@ public class LoginPage extends BasePage {
     }
 
     public void setEmail(String email) {
-        Selenide.sleep(10000);
         emailInput.setValue(email);
     }
 
     public void setPassword(String password) {
-        Selenide.sleep(10000);
         passwordInput.setValue(password);
     }
 
     public void clickLoginButton() {
-        Selenide.sleep(10000);
         loginButton.click();
     }
 

@@ -16,8 +16,9 @@ public class AdCreateSteps {
         this.dataGenerator = new DataGenerator();
     }
 
-    @Given("User is authorized in the system")
-    public void userIsLoggedIn() {
+    @Given("User is authorized in the system for ad creation")
+    public void userIsAuthorizedForAdCreation() {
+        // User is already registered in the system from previous step
         context.loginPage.openPage();
         context.loginPage.loginUser(context.userRegisterData);
         Assertions.assertTrue(context.homePageAfterLogin.isAuthorized());

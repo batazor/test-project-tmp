@@ -7,8 +7,8 @@ Feature: Advertisement edit
 
   @edit
   Scenario: Successful advertisement edit
-    Given User is registered in the system
-    And User is authorized in the system
+    Given User is registered in the system for ad edit
+    And User is authorized in the system for ad edit
     And User has a created advertisement
     When User clicks edit button
     Then Ad create form is opened

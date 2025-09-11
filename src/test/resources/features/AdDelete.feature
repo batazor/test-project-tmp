@@ -7,8 +7,8 @@ Feature: Advertisement delete
 
   @delete
   Scenario: Successful advertisement delete
-    Given User is registered in the system
-    And User is authorized in the system
-    And User has a created advertisement
+    Given User is registered in the system for ad deletion
+    And User is authorized in the system for ad deletion
+    And User has a created advertisement for deletion
     When User goes to profile with ads
     Then Delete button is available

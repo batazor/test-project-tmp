@@ -1,0 +1,27 @@
+-------------------------------------------------------------------------------
+Test set: ru.praktikum_services.stand.qa_desk.RunCucumberTest
+-------------------------------------------------------------------------------
+Tests run: 6, Failures: 2, Errors: 0, Skipped: 0, Time elapsed: 53.27 s <<< FAILURE! -- in ru.praktikum_services.stand.qa_desk.RunCucumberTest
+Advertisement delete.Successful advertisement delete -- Time elapsed: 19.64 s <<< FAILURE!
+java.lang.AssertionError: Delete button not found
+	at ru.praktikum_services.stand.qa_desk.pages.ProfilePage.hasDeleteButton(ProfilePage.java:34)
+	at ru.praktikum_services.stand.qa_desk.AdDeleteSteps.deleteButtonAvailable(AdDeleteSteps.java:49)
+	at ✽.Delete button is available(classpath:features/AdDelete.feature:14)
+
+Advertisement edit.Successful advertisement edit -- Time elapsed: 15.94 s <<< FAILURE!
+Element should have text 'Lightweight Cotton Chair' {.createListing_title__IFtFs}
+Element: '<h1 class="hi createListing_title__IFtFs">Новое объявление</h1>'
+Screenshot: file:/Users/user/myprojects/Final_project/target/selenide-reports/1757619529539.0.png
+Page source: file:/Users/user/myprojects/Final_project/target/selenide-reports/1757619529539.0.html
+Timeout: 10 s.
+	at com.codeborne.selenide.impl.WebElementSource.checkCondition(WebElementSource.java:121)
+	at com.codeborne.selenide.commands.Should.execute(Should.java:30)
+	at com.codeborne.selenide.commands.Should.execute(Should.java:14)
+	at com.codeborne.selenide.commands.Commands.execute(Commands.java:155)
+	at com.codeborne.selenide.impl.SelenideElementProxy.dispatchAndRetry(SelenideElementProxy.java:133)
+	at com.codeborne.selenide.impl.SelenideElementProxy.invoke(SelenideElementProxy.java:85)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.shouldHave(Unknown Source)
+	at ru.praktikum_services.stand.qa_desk.pages.EditAdPage.hasTitle(EditAdPage.java:23)
+	at ru.praktikum_services.stand.qa_desk.AdEditSteps.userEditsAd(AdEditSteps.java:45)
+	at ✽.User clicks edit button(classpath:features/adEdit.feature:13)
+

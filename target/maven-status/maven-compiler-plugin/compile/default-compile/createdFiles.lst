@@ -1,0 +1,16 @@
+ru/praktikum_services/stand/qa_desk/pages/EditAdPage.class
+ru/praktikum_services/stand/qa_desk/pages/ProfilePage.class
+ru/praktikum_services/stand/qa_desk/pages/LoginPage.class
+ru/praktikum_services/stand/qa_desk/api/AdCreateData.class
+ru/praktikum_services/stand/qa_desk/api/BaseHttpClient.class
+ru/praktikum_services/stand/qa_desk/api/UserRegisterData.class
+ru/praktikum_services/stand/qa_desk/pages/BasePage.class
+ru/praktikum_services/stand/qa_desk/constants/Elements.class
+ru/praktikum_services/stand/qa_desk/pages/HomePageAfterLogin.class
+ru/praktikum_services/stand/qa_desk/pages/RegistrationPage.class
+ru/praktikum_services/stand/qa_desk/constants/Endpoints.class
+ru/praktikum_services/stand/qa_desk/api/UserApi.class
+ru/praktikum_services/stand/qa_desk/pages/CreateAdPage.class
+ru/praktikum_services/stand/qa_desk/pages/HomePageBeforeLogin.class
+ru/praktikum_services/stand/qa_desk/api/DataGenerator.class
+ru/praktikum_services/stand/qa_desk/constants/Url.class

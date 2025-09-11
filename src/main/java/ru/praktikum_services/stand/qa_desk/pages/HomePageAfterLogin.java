@@ -4,24 +4,23 @@ import com.codeborne.selenide.SelenideElement;
 
 import static com.codeborne.selenide.Selenide.*;
 import static ru.praktikum_services.stand.qa_desk.constants.Elements.*;
-import static ru.praktikum_services.stand.qa_desk.constants.Url.*;
+import static ru.praktikum_services.stand.qa_desk.constants.Url.HOST;
 import static com.codeborne.selenide.Condition.visible;
 
 public class HomePageAfterLogin extends BasePage {
 
     private final SelenideElement profileButton = $(PROFILE_BUTTON_SELECTOR);
     private final SelenideElement username = $(USERNAME_SELECTOR);
-    private final SelenideElement logoutButton = $(LOGOUT_BUTTON_XPATH);
-    private final SelenideElement createAdButton = $(CREATE_AD_BUTTON_XPATH);
+    private final SelenideElement logoutButton = $x(LOGOUT_BUTTON_XPATH);
+    private final SelenideElement createAdButton = $x(CREATE_AD_BUTTON_XPATH);
 
     CreateAdPage createAdPage = page(CreateAdPage.class);
     ProfilePage profilePage = page(ProfilePage.class);
 
-//    @Override
-//    public HomePageAfterLogin openPage() {
-//        open(HOST);
-//        return this;
-//    }
+    @Override
+    public void openPage() {
+        open(HOST);
+    }
 
     public String getUsername() {
         return username.getText();

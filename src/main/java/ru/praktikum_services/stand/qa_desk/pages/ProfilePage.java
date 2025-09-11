@@ -41,4 +41,8 @@ public class ProfilePage extends BasePage {
         $$(EDIT_BUTTON_SELECTOR).get(0).click();
     }
 
+    public void clickDeleteButton() {
+        $$(DELETE_BUTTON_SELECTOR).get(0).click();
+    }
+
 }

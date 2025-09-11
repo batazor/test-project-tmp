@@ -1,0 +1,16 @@
+/Users/user/myprojects/Final_project/src/main/java/ru/praktikum_services/stand/qa_desk/api/AdCreateData.java
+/Users/user/myprojects/Final_project/src/main/java/ru/praktikum_services/stand/qa_desk/api/BaseHttpClient.java
+/Users/user/myprojects/Final_project/src/main/java/ru/praktikum_services/stand/qa_desk/api/DataGenerator.java
+/Users/user/myprojects/Final_project/src/main/java/ru/praktikum_services/stand/qa_desk/api/UserApi.java
+/Users/user/myprojects/Final_project/src/main/java/ru/praktikum_services/stand/qa_desk/api/UserRegisterData.java
+/Users/user/myprojects/Final_project/src/main/java/ru/praktikum_services/stand/qa_desk/constants/Elements.java
+/Users/user/myprojects/Final_project/src/main/java/ru/praktikum_services/stand/qa_desk/constants/Endpoints.java
+/Users/user/myprojects/Final_project/src/main/java/ru/praktikum_services/stand/qa_desk/constants/Url.java
+/Users/user/myprojects/Final_project/src/main/java/ru/praktikum_services/stand/qa_desk/pages/BasePage.java
+/Users/user/myprojects/Final_project/src/main/java/ru/praktikum_services/stand/qa_desk/pages/CreateAdPage.java
+/Users/user/myprojects/Final_project/src/main/java/ru/praktikum_services/stand/qa_desk/pages/EditAdPage.java
+/Users/user/myprojects/Final_project/src/main/java/ru/praktikum_services/stand/qa_desk/pages/HomePageAfterLogin.java
+/Users/user/myprojects/Final_project/src/main/java/ru/praktikum_services/stand/qa_desk/pages/HomePageBeforeLogin.java
+/Users/user/myprojects/Final_project/src/main/java/ru/praktikum_services/stand/qa_desk/pages/LoginPage.java
+/Users/user/myprojects/Final_project/src/main/java/ru/praktikum_services/stand/qa_desk/pages/ProfilePage.java
+/Users/user/myprojects/Final_project/src/main/java/ru/praktikum_services/stand/qa_desk/pages/RegistrationPage.java

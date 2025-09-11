@@ -11,11 +11,11 @@ import static ru.praktikum_services.stand.qa_desk.constants.Elements.*;
 
 public class RegistrationPage extends BasePage {
 
-    private final SelenideElement emailInput = $(EMAIL_INPUT_XPATH);
-    private final SelenideElement passwordInput = $(PASSWORD_INPUT_XPATH);
-    private final SelenideElement submitPasswordInput = $(SUBMIT_PASSWORD_XPATH);
-    private final SelenideElement createAccountButton = $(CREATE_ACCOUNT_BUTTON_XPATH);
-    private final SelenideElement registrationError = $(REGISTRATION_ERROR_XPATH);
+    private final SelenideElement emailInput = $x(EMAIL_INPUT_XPATH);
+    private final SelenideElement passwordInput = $x(PASSWORD_INPUT_XPATH);
+    private final SelenideElement submitPasswordInput = $x(SUBMIT_PASSWORD_XPATH);
+    private final SelenideElement createAccountButton = $x(CREATE_ACCOUNT_BUTTON_XPATH);
+    private final SelenideElement registrationError = $x(REGISTRATION_ERROR_XPATH);
 
     HomePageAfterLogin homePage = page(HomePageAfterLogin.class);
 

@@ -13,7 +13,7 @@ public class CreateAdPage extends BasePage {
     private final SelenideElement nameInput = $(NAME_INPUT_SELECTOR);
     private final SelenideElement descriptionInput = $(DESCRIPTION_SELECTOR);
     private final SelenideElement priceInput = $(PRICE_INPUT_SELECTOR);
-    private final SelenideElement publishButton = $(POST_BUTTON_XPATH);
+    private final SelenideElement publishButton = $x(POST_BUTTON_XPATH);
 
     @Override
     public void openPage() {
